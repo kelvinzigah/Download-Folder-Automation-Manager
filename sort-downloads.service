@@ -1,0 +1,8 @@
+\[Unit]
+Description=Sort Downloads Folder Automatically
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/Downloads/Others/sort_downloads.py
+
+

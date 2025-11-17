@@ -1,0 +1,11 @@
+[Unit]
+Description=Run sort downloads script periodically and at boot
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=15m
+Persistent=true
+
+[Install]
+WantedBy=default.target
+
